@@ -1,0 +1,36 @@
+# Python virtual environments
+.venv/
+venv/
+env/
+**/.venv/
+**/.venv*/
+**/venv/
+
+# Python cache
+__pycache__/
+*.py[cod]
+
+# IDE configuration
+.idea/
+.vscode/
+.refact/
+
+# Environment variables and secrets
+.env
+.env.*
+!.env.example
+
+# Streamlit secrets
+.streamlit/secrets.toml
+
+# Logs
+*.log
+
+# Large model files
+*.gguf
+*.safetensors
+*.bin
+
+# OS files
+.DS_Store
+Thumbs.db
