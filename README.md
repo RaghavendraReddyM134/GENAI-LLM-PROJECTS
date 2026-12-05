@@ -31,7 +31,7 @@ Hands-on implementations exploring LangChain and local LLM integration.
 
 ### 2. CrewAI Projects
 
-Experiments with AI agents, tasks, and crew orchestration using local LLMs.
+Experiments with AI agents, tasks, and crew orchestration using local LLMs..
 
 | Project | Description |
 |---|---|
